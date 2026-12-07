@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#3F6255"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#C5A467" stroke-width="10"/>
+  <!-- Courbes de niveau dorées subtiles en fond -->
+  <path d="M56 380 Q180 340 280 385 T456 360" fill="none" stroke="#C5A467" stroke-width="4" opacity="0.45"/>
+  <path d="M56 420 Q190 385 290 425 T456 400" fill="none" stroke="#C5A467" stroke-width="3" opacity="0.32"/>
+  <!-- Arche botanique crème -->
+  <path d="M132 390 L132 230 A124 124 0 0 1 380 230 L380 390 Z" fill="#FAF7F2" stroke="#C5A467" stroke-width="8"/>
+  <!-- Arbre / rameau plume & aquarelle -->
+  <path d="M256 368 L256 172" stroke="#2B4C3F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M256 296 C215 288 188 260 176 228 C210 234 242 256 256 296 Z" fill="#5D8B68" stroke="#2B4C3F" stroke-width="6"/>
+  <path d="M256 278 C298 268 328 240 340 206 C304 214 272 238 256 278 Z" fill="#5D8B68" stroke="#2B4C3F" stroke-width="6"/>
+  <path d="M256 226 C224 214 202 184 202 152 C230 164 248 192 256 226 Z" fill="#3F6255" stroke="#2B4C3F" stroke-width="6"/>
+  <path d="M256 218 C288 206 312 178 314 146 C284 158 266 186 256 218 Z" fill="#E5A938" stroke="#2B4C3F" stroke-width="6"/>
+  <!-- Fleur terracotta & soleil -->
+  <circle cx="256" cy="146" r="16" fill="#C75C30" stroke="#2B4C3F" stroke-width="5"/>
+  <circle cx="256" cy="146" r="6" fill="#FAF7F2"/>
+  <!-- Sol / colline -->
+  <path d="M132 352 Q256 324 380 352 L380 390 L132 390 Z" fill="#5D8B68" opacity="0.35"/>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "name": "L'Appli Jardin",
+  "short_name": "Appli Jardin",
+  "description": "Plan topographique interactif, courbes de niveau, potager, forêt comestible, semis, budget et coin Mini-Jardiniers pour toute la famille.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF7F2",
+  "theme_color": "#3F6255",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "🗺️ Mon Plan & Topo",
+      "short_name": "Plan",
+      "url": "./?tab=plan",
+      "icons": [{ "src": "./icon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "☀️ Aujourd'hui & Mini-Jardiniers",
+      "short_name": "Aujourd'hui",
+      "url": "./?tab=today",
+      "icons": [{ "src": "./icon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "🛒 Mode Jardinerie",
+      "short_name": "Achats",
+      "url": "./?tab=projects",
+      "icons": [{ "src": "./icon.svg", "sizes": "any" }]
+    }
+  ]
+}
